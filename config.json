@@ -70,6 +70,7 @@
       { "text": "绝区零", "url": "https://zzz.mihoyo.com/" },
       { "text": "GTA 5", "url": "https://www.rockstargames.com/V/" },
       { "text": "劲舞团", "url": "https://au.9you.com/" },
+      { "text": "梦三国", "url": "https://www.m3guo.com/" },
       { "text": "热血传奇", "url": "https://mir2.web.sdo.com/" },
       { "text": "冒险岛", "url": "https://mxd.web.sdo.com/" },
       { "text": "泡泡堂", "url": "https://bnb.web.sdo.com/" },
@@ -162,6 +163,7 @@
       { "text": "BiliBili哔哩哔哩", "url": "https://app.bilibili.com/" },
       { "text": "快手", "url": "https://www.kuaishou.com/" },
       { "text": "QQ音乐", "url": "https://y.qq.com/download/index.html" },
+      { "text": "汽水音乐", "url": "https://qishui.douyin.com/" },
       { "text": "网易云音乐", "url": "https://music.163.com/#/download" },
       { "text": "酷狗音乐", "url": "https://download.kugou.com/" },
       { "text": "酷我音乐", "url": "https://kuwo.cn/down" },
@@ -211,6 +213,7 @@
       { "text": "微星Msi产品驱动", "url": "https://www.msi.cn/support/download" },
       { "text": "华为Huawei产品驱动", "url": "https://consumer.huawei.com/cn/support/driver-list/" },
       { "text": "小米Mi产品驱动", "url": "https://www.mi.com/service/notebook/drivers" },
+      { "text": "宏碁Acer产品驱动", "url": "https://www.acer.com.cn/support.html?type=1" },     
       { "text": "佳能Canon产品及打印机", "url": "https://www.canon.com.cn/supports/download" },
       { "text": "惠普HP产品及打印机", "url": "https://support.hp.com/cn-zh/drivers" },
       { "text": "爱普生Epson产品及打印机", "url": "https://www.epson.com.cn/services/guidedrive.html" },
@@ -219,15 +222,19 @@
       { "text": "富士施乐FUJIFILM产品及打印机", "url": "https://m3support-fb.fujifilm-fb.com.cn/driver_downloads/www/" },
       { "text": "OKI产品及打印机", "url": "https://www.oki.com/cn/printing/" },
       { "text": "瓦尔基里valkyrie", "url": "https://www.valkyrie.com.cn/" },
-      { "text": "利民thermalright", "url": "https://thermalright.com.cn/downloads" },
-      { "text": "罗技logitech G HUB", "url": "https://www.logitechg.com/zh-cn/software/ghub" },
+      { "text": "利民Thermalright", "url": "https://thermalright.com.cn/downloads" },
+      { "text": "罗技Logitech G HUB", "url": "https://www.logitechg.com/zh-cn/software/ghub" },
+      { "text": "机械革命Mechrevo产品驱动", "url": "https://www.mechrevo.com/cn/downloads" },
+      { "text": "机械师Machenike产品驱动", "url": "https://www.machenike.com/driver" },
+      { "text": "神舟hasee产品驱动", "url": "http://www.hasee.com/after/index" },
       { "text": "技嘉Gigabyte产品驱动", "url": "https://www.gigabyte.cn/Support/Consumer/Download" }
     ]
   },
   {
-    "category": "杀毒软件",
+    "category": "杀毒清理",
     "items": [
       { "text": "360安全", "url": "https://www.360.cn/" },
+      { "text": "360杀毒", "url": "https://sd.360.cn/" },
       { "text": "腾讯电脑管家", "url": "https://guanjia.qq.com/" },
       { "text": "火绒安全", "url": "https://www.huorong.cn/" },
       { "text": "微软电脑管家", "url": "https://pcmanager.microsoft.com/zh-cn" }
